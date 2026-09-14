@@ -4,7 +4,7 @@
 
 body {
   margin: 0;
-  background: pink;
+  background: pink
   color: #222;
   font-family: "Helvetica Neue", Arial, sans-serif;
 }
@@ -42,7 +42,7 @@ h2 {
   font-weight: 900;
   letter-spacing: -0.04em;
   text-transform: uppercase;
-  color: rgb(231, 11, 47) 
+  color: white(231, 11, 47) 
 }
 
 .content > p {
@@ -93,7 +93,7 @@ h2 {
 }
 
 #interests li:hover {
-  background: #000;
+  background: #ebeaea;
   color: pink
   border-color: #000;
   transform: translateY(-2px);
